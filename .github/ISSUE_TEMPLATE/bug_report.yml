@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Gracias por avisar. Antes de enviarlo, mira si ya está en los [issues abiertos](https://github.com/irilopa/PokeManager/issues) o en el [historial de bugs](https://github.com/irilopa/PokeManager/blob/master/docs/bugs.md).
+        Gracias por avisar. Antes de enviarlo, mira si ya está en los [issues abiertos](https://github.com/irilopa/PokeManager/issues) o en el [historial de bugs](https://github.com/irilopa/PokeManager/blob/main/docs/bugs.md).
 
         ⚠️ **No escribas nunca tu contraseña ni datos personales** (email, nombre) en el issue: es público.
 

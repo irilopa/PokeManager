@@ -39,6 +39,6 @@ firebase emulators:exec --only auth,firestore --project pokemanager-6113d "./gra
 - [ ] Los tests pasan en local y he añadido tests para lo nuevo o lo corregido.
 - [ ] Si cambia el modelo de datos, he actualizado `firestore.rules` y `FirestoreRulesEmulatorTest`.
 - [ ] Si cambia la interfaz, se ve bien en modo claro y oscuro.
-- [ ] Si es un bug, lo he añadido al [historial de bugs](https://github.com/irilopa/PokeManager/blob/master/docs/bugs.md) (`docs/bugs.md`).
+- [ ] Si es un bug, lo he añadido al [historial de bugs](https://github.com/irilopa/PokeManager/blob/main/docs/bugs.md) (`docs/bugs.md`).
 - [ ] Si cambia el README, he editado solo `README.md`: la versión en inglés la genera el workflow «README translate».
 - [ ] No hay contraseñas, claves ni datos personales en el código, los tests ni las capturas.
