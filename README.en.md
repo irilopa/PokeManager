@@ -147,7 +147,7 @@ The release build is optimized with R8 and reports crashes to Firebase Crashlyti
 | End-to-end | Sign-up, sign-in, collection, search, detail and sign-out with the real Firebase SDK | see below |
 | README screenshots | Generates the images in `docs/screenshots/` with a sample collection | see below |
 
-Every push to `master` and every pull request runs the build and **the whole suite, including the E2E tests against Firebase Emulator Suite**, on [GitHub Actions](https://github.com/irilopa/PokeManager/actions/workflows/ci.yml). The test report, screenshots and debug APK are kept as artifacts of each run.
+Every push to `main` and every pull request runs the build and **the whole suite, including the E2E tests against Firebase Emulator Suite**, on [GitHub Actions](https://github.com/irilopa/PokeManager/actions/workflows/ci.yml). The test report, screenshots and debug APK are kept as artifacts of each run.
 
 The E2E and screenshot tests use Robolectric against **Firebase Emulator Suite**, without touching any real project. If the emulators are not running, they are skipped and the unit suite stays green.
 
@@ -211,15 +211,17 @@ What data is collected, why, and how to delete it is explained in the [privacy p
 
 ## Contributing
 
-Contributions are welcome:
+Contributions are welcome. Read the [contribution guide](.github/CONTRIBUTING.md) to set up the environment, run the tests and submit a pull request that follows the project's standards.
 
-1. Fork the repository and create a branch from `master` (`git checkout -b feature/my-improvement`).
+1. Fork the repository and create a branch from `main` (`git switch -c feature/my-improvement`).
 2. Add or update the relevant tests and make sure `./gradlew testDebugUnitTest` passes.
 3. Open a pull request: the template asks what changes, how it was tested and a checklist. Include screenshots if it affects the UI.
 
-The README exists in Spanish ([README.md](README.md)) and English (this file). The Spanish version is the source: when a change is merged into `master`, the `README translate` workflow translates the differences with the Claude API and opens a pull request with the updated `README.en.md`. The `README sync` check verifies that both versions keep the same structure.
+The README exists in Spanish ([README.md](README.md)) and English (this file). The Spanish version is the source: when a change is merged into `main`, the `README translate` workflow translates the differences with the Claude API and opens a pull request with the updated `README.en.md`. The `README sync` check verifies that both versions keep the same structure.
 
 For bugs or ideas, open an [issue](https://github.com/irilopa/PokeManager/issues/new/choose) using the bug or enhancement template. Fixed bugs, with their cause and the test that prevents them from returning, are listed in the [bug history](docs/bugs.md) (in Spanish).
+
+The community follows the [code of conduct](.github/CODE_OF_CONDUCT.md). For help, see the [support guide](.github/SUPPORT.md); security issues must be reported privately according to the [security policy](.github/SECURITY.md).
 
 ## Author
 

@@ -1,12 +1,12 @@
 name: README translate
 
-# Cuando cambia README.md en master, Claude traduce los cambios a README.en.md
+# Cuando cambia README.md en main, Claude traduce los cambios a README.en.md
 # y abre un pull request para revisarlos. Requiere el secreto ANTHROPIC_API_KEY
 # y, en Settings → Actions → General, permitir que GitHub Actions cree pull requests.
 
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - README.md
   workflow_dispatch:
@@ -70,7 +70,7 @@ jobs:
           commit-message: "docs: actualizar README.en.md con la traducción de README.md"
           title: "docs: traducción automática de README.md al inglés"
           body: |
-            `README.md` ha cambiado en `master` y Claude ha actualizado `README.en.md`.
+            `README.md` ha cambiado en `main` y Claude ha actualizado `README.en.md`.
 
             - Revisa el diff antes de fusionar: la traducción reutiliza las frases ya existentes y solo debería cambiar lo que cambió en español.
             - La estructura de las dos versiones ya se ha validado con `check_readme_sync.py`.

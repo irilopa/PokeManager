@@ -48,7 +48,7 @@ def changed_files(base: str) -> set[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--base", help="referencia git con la que comparar (p. ej. origin/master)")
+    parser.add_argument("--base", help="referencia git con la que comparar (p. ej. origin/main)")
     parser.add_argument("--translation-pr", action="store_true",
                         help="el pull request viene del workflow de traducción")
     args = parser.parse_args()
