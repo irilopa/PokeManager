@@ -68,7 +68,7 @@ def translate(spanish: str, english: str) -> str:
     ) as stream:
         message = stream.get_final_message()
 
-    print(f"Modelo: {message.model} · request id: {message._request_id} · "
+    print(f"Modelo: {message.model} · "
           f"tokens entrada/salida: {message.usage.input_tokens}/{message.usage.output_tokens}")
 
     if message.stop_reason == "refusal":
